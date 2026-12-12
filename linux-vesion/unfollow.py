@@ -1,13 +1,9 @@
 import webbrowser
-import time
-import random       
+import time    
 from pynput.keyboard import Controller as KeyboardController, Key
-from pynput.mouse import Button, Controller as MouseController
 keyboard = KeyboardController()
-mouse = MouseController()
 
-
-for i in range(37):
+for i in range(4):
     #Read first line of text.txt
     with open("unfollow.txt", "r", encoding="utf-8") as text:
         idname = text.readline()
